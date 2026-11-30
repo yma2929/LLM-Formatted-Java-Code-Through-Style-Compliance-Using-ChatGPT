@@ -1,0 +1,24 @@
+1) Indent with 2 spaces; use no tabs. Continuation
+lines use at least 4 additional spaces. Re-indent
+comments without changing their text.
+2) Put spaces around binary operators and after
+commas; no space before commas or semicolons.
+Do not add unnecessary spaces inside generic
+angle brackets.
+3) One statement per line. Lines should not exceed
+100 characters. Follow the guide’s permitted
+exceptions; wrap before a binary operator and
+separate class members with a blank line where
+required.
+4) Opening braces stay on the same line as the
+declaration (K&R style).
+5) Closing braces normally go on their own line,
+except when followed by else, catch, or finally
+(for example, “} else {”).
+6) Use braces for if, else, for, while, and do state
+ments as required by the style guide, without
+changing program behavior.
+7) Do not change the program’s behavior, names,
+or comment text.
+8) Return only the formatted code.
+[Java code is inserted here]
